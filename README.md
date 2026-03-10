@@ -1,16 +1,25 @@
 ## Hi there 👋
+💻 Backend Java Developer  
+🎓 I have completed my Master’s degree and am passionate about working in the IT industry, with experience in multiple programming languages and backend development.
 
-<!--
-**DeekshaMadappa/DeekshaMadappa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+- Java
+- Spring Boot
+- MySQL
+- REST APIs
+- Git
+- Docker
+- kubernetes
 
-Here are some ideas to get you started:
+## Projects
+🔹 Student Management System  
+🔹 Task Manager API  
+🔹 Library Management System  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Spring Boot
+- Microservices
+
+## Contact
+LinkedIn: (add your link)
+Email: (add your email)
